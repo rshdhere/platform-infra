@@ -1,3 +1,3 @@
 # Infrastructure
 
-This repository is the shared home for infrastructure across my projects.
+Each folder in [projects/](projects/) contains one project's infrastructure. Shared GitHub workflows live in [.github/workflows/](.github/workflows/).
